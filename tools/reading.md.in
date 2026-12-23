@@ -1,0 +1,27 @@
+## 观点与故事
+
+以下是早期研究笔记，包含编者的讨论。各篇原作和导读可按[议题](atlas/README.md)或[人物](sources.md)单独查阅。
+
+- **一个学生用一堂课写完了一学期项目的代码。** 老师接下来问的，变成了既然能做到这些，还想做什么？[Ethan Mollick 谈创业、品味和学徒制](notes/mollick-where-choice-lives.md)
+- **有人问海报进展如何，AI 直接把未完成的草稿发到了群里。** 同样是翻出旧资料，为什么另一个人会觉得帮了大忙？[两件关于记忆与信任的小事](notes/mollick-team.md)
+- **九份玩具方案连城堡的名字都一样。** 打开分别保存的三组答卷，才知道是谁起了这些名字。[九座同名的城堡](notes/toy.md)
+- **一个人写得更新鲜，一群人写得更像。** 换成先给例子排序，结果又有不同。[八句话的故事](notes/stories.md) · [旧轮胎的新用途](notes/examples.md) · [放在一起读](threads/ideas.md)
+
+## 十二个长期问题
+
+同一份材料可以出现在几个问题下。选一个问题，顺着链接读到原文。
+
+| 方向 | 问题 | 可以从这里开始 |
+|---|---|---|
+| 智能与科学 | AI 怎样从回答问题走向提出新猜想？ | [Hassabis 谈科学发现](atlas/science.md#s22) · [Karpathy 的限时实验](atlas/agency.md#s44) |
+| 技术与物理世界 | 哪些任务能交给智能体，哪些还要等现实给出反馈？ | [李飞飞谈空间智能](atlas/science.md#s80) · [数据中心的供电](atlas/science.md#s81) |
+| 创业范式 | 一个人能做的事多了，创业最难的部分移到了哪里？ | [沃顿创业课](atlas/learning.md#s50) · [梁文锋访谈](atlas/teams.md#s71) |
+| 产业与投资 | 模型、工具和使用它们的公司，谁能留下更多价值？ | [一份合同，两笔预算](atlas/business.md#s31) · [企业实际在买什么](atlas/business.md#s32) |
+| 企业与组织 | 个人工作得更快，团队为何未必更顺畅？ | [李志飞谈团队接力](atlas/teams.md#s29) · [AI 进入工作群](atlas/teams.md#s38) |
+| 青年就业 | 初级工作由 AI 承担后，年轻人从哪里获得第一份经验？ | [美国的招聘记录](atlas/work.md#s42) · [荷兰职业报告](atlas/work.md#s65) · [师傅与徒弟](https://marinamogilko.co/episode/sHHYVvG_C4Q/#t-37) |
+| 大学与教育 | 随时能得到答案，哪些能力还得自己练？ | [土耳其数学测验](atlas/learning.md#s51) · [哈佛物理练习](atlas/learning.md#s68) |
+| 经济与分配 | 生产率提高了，收益会变成利润、工资、闲暇，还是更低的价格？ | [Acemoglu、Johnson 论自动化](atlas/work.md#s73) · [企业利润](atlas/work.md#s34) |
+| 权力与治理 | 当 AI 能读、能判断、能代人行动，决定权交给了谁？ | [Robert Williams 的自述](atlas/public.md#s78) · [登机口的摄像头](atlas/public.md#s79) |
+| 创作与媒体 | 当内容随手可得，怎样保留自己的眼光和表达？ | [原画师的经历](atlas/creators.md#s69) · [Dan Koe 谈写作](atlas/creators.md#s15) |
+| 人的主体性 | 当职业不再定义一个人，成就感和意义从哪里来？ | [Hassabis 谈工作的意义](atlas/science.md#s23) · [喜欢的那部分工作](atlas/creators.md#s20) |
+| 公益与全球差异 | 人人都能得到建议，机会差距就会缩小吗？ | [埃多州课后辅导](atlas/learning.md#s83) · [肯尼亚经营者](atlas/learning.md#s52) |

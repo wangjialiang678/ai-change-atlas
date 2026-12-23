@@ -1,0 +1,21 @@
+[
+  {"id": "mollick", "name": "Ethan Mollick · One Useful Thing", "url": "https://www.oneusefulthing.org/feed"},
+  {"id": "dwarkesh", "name": "Dwarkesh Podcast", "url": "https://www.dwarkesh.com/feed"},
+  {"id": "willison", "name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/"},
+  {"id": "lenny", "name": "Lenny’s Newsletter", "url": "https://www.lennysnewsletter.com/feed"},
+  {"id": "restofworld", "name": "Rest of World", "url": "https://restofworld.org/feed/"},
+  {"id": "latent-space", "name": "Latent Space", "url": "https://www.latent.space/feed"},
+  {"id": "lex-fridman", "name": "Lex Fridman Podcast", "url": "https://lexfridman.com/feed/podcast/"},
+  {"id": "podcast-notes", "name": "dimthink/awesome-ai-podcast-notes", "url": "https://github.com/dimthink/awesome-ai-podcast-notes/commits.atom"},
+  {"id": "founder-kb", "name": "Memories-ai-labs/ai-founder-kb", "url": "https://github.com/Memories-ai-labs/ai-founder-kb/commits.atom"},
+  {"id": "thought-foundry", "name": "austery/thought-foundry-content", "url": "https://github.com/austery/thought-foundry-content/commits.atom"},
+  {"id": "daily-summaries", "name": "az9713/daily-summaries", "url": "https://github.com/az9713/daily-summaries/commits.atom"},
+  {"id": "brianmadden", "name": "toomanybrians/brianmadden-ai", "url": "https://github.com/toomanybrians/brianmadden-ai/commits.atom"},
+  {"id": "thinkers", "name": "isorobo/wiki-obsidian-thinkers-ai", "url": "https://github.com/isorobo/wiki-obsidian-thinkers-ai/commits.atom"},
+  {"id": "frontier", "name": "JOYCE9896/frontier-ai-courses", "url": "https://github.com/JOYCE9896/frontier-ai-courses/commits.atom"},
+  {"id": "scholion", "name": "thluiz/scholion", "url": "https://github.com/thluiz/scholion/commits.atom"},
+  {"id": "kolwiki", "name": "nolimitkun/ai-kol-wiki", "url": "https://github.com/nolimitkun/ai-kol-wiki/commits.atom"},
+  {"id": "modrn", "name": "jarmolkowicz/knowledge-base-modrn-mind", "url": "https://github.com/jarmolkowicz/knowledge-base-modrn-mind/commits.atom"},
+  {"id": "pew", "name": "Pew Research Center", "url": "https://www.pewresearch.org/feed/"},
+  {"id": "wharton", "name": "Knowledge at Wharton", "url": "https://knowledge.wharton.upenn.edu/feed/"}
+]
