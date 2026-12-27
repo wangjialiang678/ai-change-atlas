@@ -18,6 +18,8 @@
 
 [期刊全文](https://journal.psych.ac.cn/xlxb/article/2026/0439-755X/0439-755X-58-11-2200.shtml)
 
+相关材料 · [与 AI 而非新的人类同事合作，短时创作任务里的体验与产出有何差异？](teams.md#s366)
+
 <a id="s152"></a>
 
 ### 三十个月后，AI 与人的合作怎样换了挡？
@@ -35,6 +37,8 @@ Ethan Mollick · 2026-10-20 · [30 Months on the Exponential (in Charts)](https:
 Daron Acemoglu、Dingwen Kong、Asuman Ozdaglar · 2026-05-05 · [AI, Human Cognition and Knowledge Collapse](https://economics.mit.edu/sites/default/files/2026-05/AI%2C%20Human%20Cognition%20and%20Knowledge%20Collapse%2005-05-26.pdf) · 英文论文选章 · 理论模型
 
 [引言](https://economics.mit.edu/sites/default/files/2026-05/AI%2C%20Human%20Cognition%20and%20Knowledge%20Collapse%2005-05-26.pdf#page=2) · 另选第 3.4、3.8、4.2–4.5、5.1–5.3 节的讨论与结论，略去数学推导。
+
+相关材料 · [ChatGPT 出现后，哪些人先离开了 Stack Overflow？](public.md#s367) · [ChatGPT 与 Wikipedia 的知识生产方式有什么不同？](public.md#s245)
 
 <a id="s62"></a>
 
@@ -57,6 +61,8 @@ Yun Wan、Yoram M. Kalman · 2026-05 · [Diverse AI personas can mitigate the ho
 Sebastian Maier、Manuel Schneider、Stefan Feuerriegel · 2026-03-09 · [Partnering with Generative AI: Experimental Evaluation of Human-Led and Model-Led Interaction in Human-AI Co-Creation](https://arxiv.org/html/2510.23324v3) · 正文
 
 [两个人加一个 AI，点子发散得越远越好吗？](ideas.md#s56) · [为什么多看例子，有时反而没那么像？](ideas.md#s63) · [把 AI 拿走，再做一道题](learning.md#s51)
+
+相关材料 · [与 AI 而非新的人类同事合作，短时创作任务里的体验与产出有何差异？](teams.md#s366)
 
 <a id="s63"></a>
 
@@ -117,6 +123,64 @@ Byung Cheol Lee、Jaeyeon Chung · 2024-08-12 · [An empirical investigation of 
 Anil R. Doshi、Oliver P. Hauser · 2024-07-12 · [Generative AI enhances individual creativity but reduces the collective diversity of novel content](https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532/) · 正文
 
 [八句话的故事](../notes/stories.md) · [先让提建议的人彼此不同](ideas.md#s62) · [为什么多看例子，有时反而没那么像？](ideas.md#s63)
+
+<a id="s301"></a>
+
+### AI 的愿望与人类道德想象有何关系？
+
+Dawkins 谈智能工程与人类脑、AGI、社会是否需要宗教，并把 AI 的起源联系到人类造神的古老愿望。
+
+Richard Dawkins / Lex Fridman Podcast · 2020-04-09 · [#87 – Richard Dawkins: Evolution, Intelligence, Simulation, and Memes](https://lexfridman.com/richard-dawkins/) · 官方节目简介与章节
+
+[官方视频](https://www.youtube.com/watch?v=5f-JlzBuUUU)
+
+<a id="s309"></a>
+
+### AGI 是否需要意识，机器会不会显得有意识？
+
+Chalmers 讨论制造意识幻觉、克隆对话、自由意志，并直接追问 AGI 是否需要意识。
+
+David Chalmers / Lex Fridman Podcast · 2020-01-29 · [David Chalmers: The Hard Problem of Consciousness](https://lexfridman.com/david-chalmers/) · 官方节目简介与章节
+
+[官方视频](https://www.youtube.com/watch?v=LW59lMvxmY4)
+
+相关材料 · [AI 是否可能受苦，控制问题意味着什么？](public.md#s292)
+
+<a id="s313"></a>
+
+### 人们为何难以预测 AI 的发展？
+
+Mitchell 讨论人们预测 AI 未来的困难、深度学习与概念、自动驾驶、具身 AI 和对超级智能的恐惧。
+
+Melanie Mitchell / Lex Fridman Podcast · 2019-12-28 · [Melanie Mitchell: Concepts, Analogies, Common Sense & Future of AI](https://lexfridman.com/melanie-mitchell/) · 官方节目简介与章节
+
+[官方视频](https://www.youtube.com/watch?v=ImKkaeUx1MU)
+
+相关材料 · [为什么 LeCun 认为 LLM 还不足以支撑通用智能？](science.md#s240)
+
+<a id="s319"></a>
+
+### 深度学习的边界与人类语言能力如何比较？
+
+Chomsky 讨论语言、认知与深度学习，并专门谈深度学习的局限和人的认知边界。
+
+Noam Chomsky / Lex Fridman Podcast · 2019-11-29 · [Noam Chomsky: Language, Cognition, and Deep Learning](https://lexfridman.com/noam-chomsky/) · 官方节目简介与章节
+
+[官方视频](https://www.youtube.com/watch?v=cMscNuSUy0I)
+
+相关材料 · [深度学习距离通用智能还缺什么？](ideas.md#s324)
+
+<a id="s324"></a>
+
+### 深度学习距离通用智能还缺什么？
+
+Marcus 讨论 AI 百年后可能的样子、深度学习的不足、知识表示、儿童学习和智能测试。
+
+Gary Marcus / Lex Fridman Podcast · 2019-10-03 · [Gary Marcus: Toward a Hybrid of Deep Learning and Symbolic AI](https://lexfridman.com/gary-marcus/) · 官方节目简介与章节
+
+[官方视频](https://www.youtube.com/watch?v=vNOTDn3D_RI)
+
+相关材料 · [Cyc 如何尝试让 AI 获得常识推理能力？](science.md#s270) · [深度学习的边界与人类语言能力如何比较？](ideas.md#s319)
 
 ---
 

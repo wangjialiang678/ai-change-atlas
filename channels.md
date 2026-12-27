@@ -4,6 +4,29 @@
 
 找访谈先试节目原站，找论文先试作者和研究机构。遇到改名的视频，按视频 ID 找字幕和章节。第三方笔记有时会延伸原作者的观点，引用时请回到原作。
 
+## 从一次访谈找起
+
+标题里不一定有 AI。比如 David Eagleman 那期谈梦、习惯和记忆，到了 [38:21](https://www.youtube.com/watch?v=m-nnyNZ0TQ0&t=2301s) 才集中讲怎样用 AI 练习思考。下表链接到已收录的单集，点开还能看到原作和具体阅读范围。
+
+| 节目 | 可以先看哪一段 | 发现新材料的方式 |
+|---|---|---|
+| [The Diary Of A CEO](https://www.youtube.com/@TheDiaryOfACEO) | [岗位与孩子的未来](atlas/work.md#s392) · [职业与小生意](atlas/business.md#s393) · [习惯与思考](atlas/learning.md#s394) | 官方视频订阅 |
+| [The Tim Ferriss Show](https://www.youtube.com/@timferriss) | [Matt Mullenweg 谈孩子学编程](atlas/learning.md#s395) | 官方视频订阅，回节目网站找文字稿 |
+| [The Knowledge Project](https://www.youtube.com/@tkppodcast) | [学校每天只花两小时学主课](atlas/learning.md#s398) | 音频订阅，另查视频频道 |
+| [The School of Greatness](https://www.youtube.com/@LewisHowes) | [Mo Gawdat 想用工具找出影响情绪的习惯](atlas/life.md#s396) | 音频订阅，按集号回查原站 |
+| [On Purpose](https://www.youtube.com/channel/UCbk_QsfaFZG6PdQeCvaYXJQ) | [Lucy Guo 谈非技术岗位的面试作业](atlas/teams.md#s397) | 每周查节目页与视频章节 |
+| [Huberman Lab](https://www.hubermanlab.com/) | [李飞飞回忆学有机化学](atlas/learning.md#s120) · [Sejnowski 谈学习策略](atlas/learning.md#s399) | 音频订阅 |
+| [ILO Future of Work](https://podcast.ilo.org/) | [创作报酬](atlas/creators.md#s400) · [拉丁美洲的工作](atlas/work.md#s401) | 国际劳工组织音频订阅 |
+| [HBR IdeaCast](https://hbr.org/podcasts/ideacast) · [Masters of Scale](https://mastersofscale.com/) | [谁需要这份 PPT](atlas/teams.md#s66) · [怎样判断 AI 是否有意识](atlas/life.md#s116) | 每周查原站及实录 |
+
+长访谈与短视频常常使用不同标题。先查嘉宾、集号、日期与章节，把同场视频、音频、文字稿放在同一条记录里。节目目录列出[已收录的单集](podcasts.md)，[订阅清单](feeds.json)列出自动发现的来源。节目被跟踪并不意味着每一期都已收录。
+
+## 直接读研究与原作
+
+- 就业与教育可以从 [NBER 工作论文](https://www.nber.org/papers)、[OECD 教育专栏](https://oecdedutoday.com/)和 [ILO 访谈](https://podcast.ilo.org/)开始。例子有[年轻人在哪一代技术上学手艺](atlas/work.md#s402)和[学生用聊天机器人做作业的 PISA 数据](atlas/learning.md#s403)。NBER 的订阅可能不附日期，发表月份以论文页为准。
+- [Normal Tech](https://www.normaltech.ai/) 收作者长文，例如[咨询公司卖给客户的五种价值](atlas/business.md#s404)。读 [Our World in Data](https://ourworldindata.org/) 的图表时，可顺着来源继续查原始调查。
+- [Berkeley AI Research](https://bair.berkeley.edu/blog/)、[METR](https://metr.org/) 和 [OpenAI](https://openai.com/news/) 分别提供研究团队的文章、独立评测与实验室发布。优先寻找实际工作、教学和社会使用中的变化。
+
 ## 作者、节目和机构
 
 - [One Useful Thing](https://www.oneusefulthing.org/feed)、[Simon Willison](https://simonwillison.net/atom/everything/)、[Wharton](https://knowledge.wharton.upenn.edu/feed/) 适合跟踪个人实践、软件和组织研究。

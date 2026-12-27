@@ -57,6 +57,17 @@ def load():
 
 def main():
     topics, records = load()
+    by_id = {r["id"]: r for r in records}
+    related = defaultdict(list)
+    for record in records:
+        targets = record.get("related", [])
+        if (not isinstance(targets, list) or any(type(i) is not int or i not in by_id
+                or i == record["id"] for i in targets) or len(set(targets)) != len(targets)):
+            raise ValueError(f"无效关联编号 {record['id']}")
+        for i in targets:
+            for left, right in ((record["id"], i), (i, record["id"])):
+                if right not in related[left]:
+                    related[left].append(right)
     grouped, people, shows = defaultdict(list), defaultdict(list), defaultdict(list)
     for r in records:
         grouped[r["topic"]].append(r)
@@ -89,6 +100,10 @@ def main():
                     seen.add(url)
             if extras:
                 block += "\n\n" + " · ".join(extras)
+            links = [entry(by_id[i], "") for i in related[r["id"]]
+                     if ".md#" + anchor(by_id[i]) + ")" not in block]
+            if links:
+                block += "\n\n相关材料 · " + " · ".join(links)
             blocks.append(block)
         write(f"atlas/{t}.md", "\n\n".join(blocks + ["---", footer]))
 
@@ -114,7 +129,11 @@ def main():
 
     count = sum(map(len, shows.values()))
     podcasts = f"# 播客、视频与演讲\n\n{menu}\n\n共 {count} 期，按各节目最近收录的原作日期排列。\n"
+    podcasts += "\n## 节目目录\n\n" + " · ".join(
+        link(f"{name}（{len(group)}）", f"#show-{min(r['id'] for r in group)}")
+        for name, group in sorted(shows.items(), key=lambda pair: pair[0].casefold())) + "\n"
     for name, guests in shows.items():
+        podcasts += f'\n<a id="show-{min(r["id"] for r in guests)}"></a>\n'
         channel = next((r["channel"] for r in guests if r.get("channel") and "watch?" not in r["channel"]), None)
         podcasts += f"\n## {link(name, channel) if channel else name}\n"
         for r in guests:
@@ -124,7 +143,10 @@ def main():
     home = "# AI Change Atlas · AI 时代的变化地图\n\n"
     home += "AI 进入课堂、公司和日常生活之后，哪些事情已经改变？从一次访谈、一篇文章或一项研究出发，读到当事人怎么做、遇到什么，又为什么改变想法。\n\n"
     home += menu.split(" · ", 1)[1] + " · [最近收录](atlas/README.md#new) · [机器可读索引](index.jsonl)\n\n"
-    home += f"**{len(records)} 份材料　{len(headings)} 个主题　{count} 期节目与演讲**\n\n## 最近发表\n"
+    home += f"**{len(records)} 份材料　{len(headings)} 个主题　{count} 期节目与演讲**\n"
+    if additions:
+        home += f"\n最近收录于 {additions[0]['added']}。下方按原作发表日期排列，补录的旧访谈见[最近收录](atlas/README.md#new)。\n"
+    home += "\n## 最近发表\n"
     for r in records[:10]:
         home += f"\n**{entry(r)}**　{r['by']} · {link(r['date'], r['original'])}\n\n{r['desc']}\n"
     home += "\n## 按主题浏览\n\n" + "　·　".join(link(v, "atlas/"+t+".md") for t, v in headings.items())

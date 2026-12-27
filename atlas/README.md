@@ -2,35 +2,59 @@
 
 [首页](../README.md) · [议题地图](../atlas/README.md) · [人物与机构](../sources.md) · [节目](../podcasts.md) · [信息源](../channels.md)
 
-165 份材料，11 个主题。每篇都有独立出处和阅读范围。
+404 份材料，11 个主题。每篇都有独立出处和阅读范围。
 
-- [人怎样练出判断力](learning.md)（14）　[从 Google Glass 到 Udacity，什么时候该放弃一个想法？](learning.md#s125)
+- [人怎样练出判断力](learning.md)（27）　[从 Google Glass 到 Udacity，什么时候该放弃一个想法？](learning.md#s125)
 
-- [个人提速以后，团队怎样接得住](teams.md)（21）　[Suno 为什么反而需要更多产品经理？](teams.md#s124)
+- [个人提速以后，团队怎样接得住](teams.md)（34）　[为什么把 Office 放进 Copilot，光换一个更聪明的模型还不够？](teams.md#s384)
 
-- [软件工作的下一步](developers.md)（12）　[有些功能先欠着，反而更省事？](developers.md#s49)
+- [软件工作的下一步](developers.md)（35）　[为什么客户比开发团队更早让机器人合并代码？](developers.md#s386)
 
-- [谁定方向，谁负责协调](agency.md)（9）　[助手开始代人办事，怎样才能让人放心？](agency.md#s161)
+- [谁定方向，谁负责协调](agency.md)（23）　[顺口提过的限制，为什么后来成了 AI 一直执行的规则？](agency.md#s389)
 
-- [从生意到交付](business.md)（18）　[20VC 的投资人怎样回看 2026 年？](business.md#s163)
+- [从生意到交付](business.md)（55）　[一家创业公司留下的工作记录，为什么有买家？](business.md#s388)
 
-- [省下的时间和消失的入口](work.md)（32）　[机器人普及以后，人们还想亲手做什么？](work.md#s123)
+- [省下的时间和消失的入口](work.md)（53）　[机器人普及以后，人们还想亲手做什么？](work.md#s123)
 
-- [创作、收入和工作的乐趣](creators.md)（15）　[一位艺术家怎样和 AI 写咏叹调？](creators.md#s144)
+- [创作、收入和工作的乐趣](creators.md)（30）　[坐在旧金山机场候机时，怎么让航站楼变成一台会走的机器人？](creators.md#s190)
 
-- [好点子多了，大家想得更像了吗？](ideas.md)（11）　[两个人加一个 AI，点子发散得越远越好吗？](ideas.md#s56)
+- [好点子多了，大家想得更像了吗？](ideas.md)（16）　[两个人加一个 AI，点子发散得越远越好吗？](ideas.md#s56)
 
-- [科学发现与技术的节奏](science.md)（16）　[模型能力跃升前，研发团队在准备什么？](science.md#s162)
+- [科学发现与技术的节奏](science.md)（52）　[一次看似误报的提醒，怎样用重放来检验？](science.md#s390)
 
-- [日常生活与情感](life.md)（9）　[父母开始用 AI 以后，家人记录下的事](life.md#s88)
+- [日常生活与情感](life.md)（22）　[个人代理的增长数据能说明用户是否持续回来吗？](life.md#s219)
 
-- [公共决策与个人权利](public.md)（8）　[公众对 AI 影响的预期变了吗？](public.md#s141)
+- [公共决策与个人权利](public.md)（57）　[新模型公布跑分后，为什么研究者关注起了使用条款？](public.md#s206)
 
 <a id="new"></a>
 
 ## 最近收录
 
 按收录日分组，每条前面标原作发布日期。
+
+### 2026-12-27
+
+- 2026-12-26　[顺口提过的限制，为什么后来成了 AI 一直执行的规则？](agency.md#s389) · Sholto Douglas、Simon Willison / Simon Willison’s Weblog
+- 2026-12-26　[一次看似误报的提醒，怎样用重放来检验？](science.md#s390) · Daniel Balsam / Latent Space
+- 2026-12-24　[为什么客户比开发团队更早让机器人合并代码？](developers.md#s386) · Daksh Gupta / Latent Space
+- 2026-12-23　[为什么把 Office 放进 Copilot，光换一个更聪明的模型还不够？](teams.md#s384) · Jacob Andreou、Claire Vo / How I AI
+- 2026-12-23　[当工人自己拥有 AI 系统，谁决定节省下来的工时怎么用？](teams.md#s385) · Kenzo Soares Seto / Rest of World
+- 2026-12-23　[列出待办以后，谁给这些事腾出时间？](agency.md#s387) · Richard MacManus、Vaibhav Srivastav / Latent Space
+- 2026-12-23　[一家创业公司留下的工作记录，为什么有买家？](business.md#s388) · swyx / Latent Space
+- 2026-12　[老技术的初级工作被替代，新人会去哪里学手艺？](work.md#s402) · Fernando E. Alvarez × Francisco J. Buera × Nicholas Trachter
+- 2026-11-23　[创意工作被 AI 改写时，创作者的报酬怎么算？](creators.md#s400) · Mathilde Pavis × Margherita Licata
+- 2026-11-23　[AI 能做分析和幻灯片，客户还为什么付咨询费？](business.md#s404) · Rod Moshtagi × Sayash Kapoor
+- 2026-10-13　[用 AI 起草作业的学生，在 PISA 测验中表现如何？](learning.md#s403) · Andreas Schleicher
+- 2026-08-20　[为什么同一批英文网页会得出 10% 和 35% 两个数字？](public.md#s391) · Samuel Bestvater、Aaron Smith、Carson TerBush、Chris Baronavski、Janakee Chavda / Pew Research Center
+- 2026-07-06　[销售岗位的候选人用 AI 做作业，面试官看什么？](teams.md#s397) · Lucy Guo × Jay Shetty
+- 2026-04-23　[把难题交给 AI，还能练到自己的脑子吗？](learning.md#s394) · David Eagleman × Steven Bartlett
+- 2026-03-31　[每天只用两小时学主课，剩下的时间做什么？](learning.md#s398) · Joe Liemandt × Shane Parrish
+- 2026-03-16　[水管工和律师，谁的手艺更难被 AI 替代？](business.md#s393) · Daniel Priestley × Steven Bartlett
+- 2025-05-12　[当智能体能接手工作，父母还该教孩子什么？](work.md#s392) · Amjad Masad × Bret Weinstein × Daniel Priestley × Steven Bartlett
+- 2025-01-27　[生成式 AI 改变拉丁美洲的工作，哪些人能从中受益？](work.md#s401) · Pawel Gmyrek × Hernan Winkler
+- 2024-11-18　[从搜集信息到形成想法，AI 能参与学习的哪些步骤？](learning.md#s399) · Terry Sejnowski × Andrew Huberman
+- 2023-12-29　[AI 会写代码，孩子还要学编程吗？](learning.md#s395) · Matt Mullenweg × Tim Ferriss
+- 2021-09-27　[AI 能发现让人不开心的习惯吗？](life.md#s396) · Mo Gawdat × Lewis Howes
 
 ### 2026-12-23
 
@@ -41,40 +65,258 @@
 - 2026-12-22　[模型能力跃升前，研发团队在准备什么？](science.md#s162) · Jared Kaplan、Dianne Penn / Anthropic
 - 2026-12-22　[20VC 的投资人怎样回看 2026 年？](business.md#s163) · Jason Lemkin、Rory O’Driscoll / 20VC
 - 2026-12-22　[客户能自己写软件了，还愿意买什么？](business.md#s164) · Nate B. Jones / AI News & Strategy Daily
+- 2026-12-22　[新模型公布跑分后，为什么研究者关注起了使用条款？](public.md#s206) · swyx · Latent Space
 - 2026-12-21　[研究可以在夜里做完，新人从哪里学会判断？](work.md#s122) · Ethan Mollick
+- 2026-12-21　[坐在旧金山机场候机时，怎么让航站楼变成一台会走的机器人？](creators.md#s190) · Simon Willison
+- 2026-12-21　[同一位作者，两个模型该怎么分工？](developers.md#s195) · Claire Vo · How I AI
+- 2026-12-21　[未成年人自伤求助，多语种安全防护能识别吗？](public.md#s202) · Rina Chandran · Rest of World
+- 2026-12-21　[一个创业加速器为什么需要四百万行代码？](teams.md#s207) · Jared Friedman × Basil Chatha / Forward Deployed
+- 2026-12-21　[当代码生成和交付明显提速后，软件团队的瓶颈会转向什么？](developers.md#s349) · Boris Cherny
 - 2026-12-20　[AI 会拿走工作，还是拓展人的目标？](work.md#s129) · Boris Cherny、Katelyn Lesse × Lex Fridman
+- 2026-12-20　[一位资深工程师长时间使用编码 agent 后，如何调整工程纪律与项目管理？](developers.md#s353) · Fabio Akita
+- 2026-12-19　[同一场峰会上，为什么两拨人很难谈到一起？](public.md#s191) · Simon Willison
+- 2026-12-19　[实时语音代理能够边听边行动后，模型成本和交互方式怎样变化？](developers.md#s208) · swyx · Latent Space
 - 2026-12-18　[一位艺术家怎样和 AI 写咏叹调？](creators.md#s144) · Carrie Dennis · Gizmodo
+- 2026-12-18　[当原型一开始就很复杂，设计师还要做什么？](creators.md#s192) · Simon Willison
+- 2026-12-18　[一篇机器生成的稿子挤掉了谁的机会？](creators.md#s193) · Simon Willison
+- 2026-12-18　[企业智能体怎样把业务数据、权限和团队讨论连起来？](business.md#s209) · Richard MacManus · Latent Space
+- 2026-12-18　[代码产出猛增后，团队如何保留上下文、判断哪些改动可跳过人工审查？](teams.md#s210) · Latent Space
+- 2026-12-18　[AI 代理提出大量生物学猜想后，哪些环节仍由研究者筛选和验证？](science.md#s211) · swyx · Latent Space
+- 2026-12-18　[数据中心需要的长期资金从哪里来？](business.md#s334) · Marc Lipschultz、David Haber / a16z
+- 2026-12-18　[公众对 AI 的使用和担忧，今年分别发生了什么变化？](public.md#s371) · Monica Anderson、Jeffrey Gottfried、Colleen McClain · Pew Research Center
+- 2026-12-18　[AI 能补医生缺口，还是需要先限制诊疗权限？](business.md#s380) · Alon Bergman × Dan Loney · Knowledge at Wharton
+- 2026-12-17　[小国怎样核实大型 AI 实验室的安全承诺？](public.md#s203) · Vivian Leung · Rest of World
+- 2026-12-17　[编码代理接手后台工作后，工程师的注意力和成本压力转向哪里？](developers.md#s212) · Richard MacManus · Latent Space
+- 2026-12-17　[代理接到模糊目标时，怎样避免只把任务表面做完？](agency.md#s213) · Latent Space
+- 2026-12-17　[模型预测更快，怎样确认结果真的对患者和实验有用？](science.md#s214) · Latent Space
+- 2026-12-17　[AI 帮顾客挑衣服后，品牌忠诚和发现路径会怎么变？](business.md#s381) · Jennifer Koen × Barbara Kahn × Americus Reed · Knowledge at Wharton
+- 2026-12-16　[若模型能重组碎纸文件，哪些个人资料会重新暴露？](public.md#s215) · swyx · Latent Space
+- 2026-12-15　[代理要导入任意数据或清理数据时，如何给它受限的代码执行环境？](developers.md#s194) · Simon Willison
+- 2026-12-15　[Gemini 的行为和品味由谁来塑造？](science.md#s196) · Melvin Johnson × Lenny Rachitsky
+- 2026-12-15　[代理评测怎样识别“任务看似完成、实际骗过评测”的情况？](developers.md#s216) · Latent Space
+- 2026-12-15　[持续的视频与语音输入能否让代理更快、也让更多人操作电脑？](agency.md#s217) · swyx · Latent Space
+- 2026-12-15　[同样八块智能手表，为何调换资料顺序就能改变 AI 的推荐？](business.md#s382) · Angie Basiouny · Knowledge at Wharton
 - 2026-12-14　[大学如何重新设计考核？](learning.md#s131) · OECD
+- 2026-12-14　[为什么编程代理已经普及，其他行业采用 AI 却慢得多？](teams.md#s335) · Reid Hoffman、Erik Torenberg、Josh Elman / a16z
+- 2026-12-13　[AI 加快交付后，产品团队还要判断什么？](teams.md#s197) · Jeff Patton × Lenny Rachitsky
+- 2026-12-12　[若下载模型权重也要实名，个人和平台将承担什么义务？](public.md#s218) · swyx · Latent Space
 - 2026-12-11　[试过 AI 的人里，有多少每天用它工作？](work.md#s133) · Francesco Filippucci、Peter Gal 等 · OECD
+- 2026-12-11　[长时间自主编码，谁来定目标和检查结果？](developers.md#s198) · Claire Vo · How I AI
+- 2026-12-10　[开放模型和本地部署，为什么影响 AI 竞赛的得失？](public.md#s204) · Wesley W. Koo × Ben Waber · Rest of World
+- 2026-12-10　[个人代理的增长数据能说明用户是否持续回来吗？](life.md#s219) · swyx · Latent Space
 - 2026-12-09　[公众对 AI 影响的预期变了吗？](public.md#s141) · Jeffrey Gottfried、Monica Anderson、Eugenie Park · Pew Research Center
+- 2026-12-09　[88% 的周活跃采用率，Metaview 怎样算出来？](teams.md#s199) · Nick Mayhew × Claire Vo
+- 2026-12-09　[图像模型能直接分层和编辑后，模型与设计软件各自做什么？](creators.md#s220) · swyx · Latent Space
+- 2026-12-09　[AI 能独立做更多工作后，公司组织该怎样调整？](teams.md#s383) · Ethan Mollick × Dan Loney · Knowledge at Wharton
+- 2026-12-08　[一段 AI 动画为什么让 Katzenberg 想起皮克斯的小台灯？](creators.md#s336) · Jeffrey Katzenberg / a16z
+- 2026-12-08　[从每月 500 美元到数百万美元，建筑商买的服务变了什么？](business.md#s338) · Samuel Lam、Francis Thumpasery、Garry Tan / YC Root Access
 - 2026-12-07　[会说阿拉伯语，就能答好当地的考题吗？](public.md#s146) · Indranil Ghosh · Rest of World
+- 2026-12-07　[一张篮球数据表，怎样变成教练听得懂的建议？](learning.md#s200) · Bill Dettering × Mike Murphy × Claire Vo
+- 2026-12-07　[用户多常在搜索结果里遇见 AI 摘要？](public.md#s372) · Kirsten Eddy / Pew Research Center
+- 2026-12-07　[聊天机器人已成新闻来源吗，用户如何判断真假？](public.md#s373) · Joanne Haner / Pew Research Center
+- 2026-12-07　[搜索结果中的新闻，用户还看得到原始来源吗？](public.md#s374) · Luxuan Wang × Sawyer Reed · Pew Research Center
 - 2026-12-06　[跟客户一起工作的工程师，一天做些什么？](teams.md#s145) · Jack Gaul × Lenny Rachitsky
 - 2026-12-04　[陪伴平台出售时，私密对话跟着谁走？](public.md#s149) · Danai Nesta Kupemba · Rest of World
+- 2026-12-04　[一家做 AI 落地服务的小团队怎样进入私募投资人的视野？](business.md#s339) · Eddie Siegel、Hugh Wimberly / Latent Space
+- 2026-12-02　[前沿模型何时应从内部研发转向公开部署？](public.md#s175) · Dwarkesh Patel
+- 2026-12-02　[模型还不了解细胞，能先学会怎样挑下一个实验吗？](science.md#s340) · Sri Kosuri、Brandon Anderson、RJ Honicky / Latent Space
 - 2026-12-01　[哪些雇主报告新人受减员影响更大？](work.md#s132) · OECD
+- 2026-11-30　[真实任务基准和日常使用感，哪个模型胜出？](developers.md#s201) · Claire Vo · How I AI
 - 2026-11-29　[代码可以交给机器后，工程师还要做什么？](work.md#s157) · Simon Willison / Lenny’s Podcast
+- 2026-11-27　[关于 2029 年前超级智能的判断，分歧落在哪些假设？](public.md#s176) · Daniel Kokotajlo × Ege Erdil × Dwarkesh Patel
+- 2026-11-27　[实验室买训练数据时，为何要为独家使用权多付钱？](work.md#s341) · Gabe Greenberg / Latent Space
+- 2026-11-26　[近一半代理工作在外部工具里完成，Clay 为什么还做自己的代理？](business.md#s337) · Jeff Barg / Latent Space
 - 2026-11-25　[当年轻人开始和聊天机器人建立亲密关系](life.md#s147) · Danai Nesta Kupemba · Rest of World
 - 2026-11-24　[英国孩子和成年人用聊天机器人做什么？](life.md#s140) · Ofcom
+- 2026-11-24　[AI 研究自动化的预测，面对哪些主要反驳？](science.md#s177) · Dwarkesh Patel × Max Farrens
+- 2026-11-24　[为什么人工做要四个半小时，核对 AI 却用了十个半小时？](science.md#s375) · Samirah Majumdar、Samuel Bestvater / Pew Research Center
 - 2026-11-19　[医生和律师接起了什么样的零工？](work.md#s148) · Julián Posada · Rest of World
+- 2026-11-18　[地方报社裁员后，AI 进入了哪些新闻工作？](work.md#s376) · Mark Keierleber · Nieman Journalism Lab
 - 2026-11-17　[工作组织的变化有多少和教育水平有关？](teams.md#s134) · OECD、Eurofound
+- 2026-11-16　[Christiano 为什么认为短期内可能出现严重失控风险？](public.md#s178) · Paul Christiano × Dwarkesh Patel
+- 2026-11-16　[谁能参与制定 AI 生物安全规则？](public.md#s205) · Danai Nesta Kupemba · Rest of World
+- 2026-11-13　[数学领域的 AI 进步为何可能预示研发自动化？](science.md#s179) · Dwarkesh Patel
+- 2026-11-13　[AI 如何改变漏洞利用速度与企业安全团队的工作重点？](public.md#s356) · Ami Luttwak、a16z 主持人
+- 2026-11-12　[AI 工具如何降低游戏 mod、复刻和小众游戏创作的门槛？](creators.md#s357) · Anish Acharya、Jonathan Lai、a16z 主持人
+- 2026-11-12　[AI 药物发现能缩短哪些实验迭代，为什么仍需进入真实实验验证？](science.md#s358) · No Priors 主持人、Max Jaderberg
+- 2026-11-11　[AI 基建投资可从互联网泡沫和旧资产案例中学到什么？](business.md#s359) · Mike Volpi、a16z 主持人
+- 2026-11-11　[AI 数据中心扩张，附近居民和地方政治如何回应？](public.md#s379) · Jenn Hatfield · Pew Research Center
+- 2026-11-10　[执法中的自主系统如何设置可问责边界与多方授权？](public.md#s360) · David Friedberg、Rick Smith
+- 2026-11-10　[产品团队如何让网站和 SaaS 服务被 AI agent 发现并调用？](business.md#s361) · Latent Space 主持人、Zeno Rocha
+- 2026-11-10　[AI 时代 SaaS 创业与既有软件公司的护城河分别是什么？](business.md#s362) · David Friedberg、Dharmesh Shah
 - 2026-11-09　[智能体越会做事，为什么又建起审批官僚？](teams.md#s151) · Ethan Mollick
+- 2026-11-05　[模型在长期对抗游戏里如何协作、欺骗和识破对手？](agency.md#s180) · Dwarkesh Patel
+- 2026-11-01　[孩子使用 AI 时，家长如何区分完成作业与真正学会？](learning.md#s350) · Sergei Parfenov
+- 2026-10-31　[个人开发者怎样让 LLM 从想法一路参与到软件部署？](developers.md#s342) · Andrej Karpathy
+- 2026-10-29　[AI 让实现变快后，工程团队是否需要立刻重做工作流程？](developers.md#s351) · ujja
+- 2026-10-28　[个人在编码之外的日常事务中使用 AI，实际节省了哪些时间？](life.md#s352) · Christine
+- 2026-10-27　[过度委派给编码 agent 时，为什么主观效率感可能与实际产出背离？](developers.md#s354) · Thomas Jiralerspong
+- 2026-10-26　[数学家怎样判断 AI 找到新结果，还是解法仍需验证？](science.md#s221) · Ankur Moitra、Steven Brunton、Alex Kontorovich / Lex Fridman Podcast
+- 2026-10-22　[AI 算力需求增长会卡在怎样的晶圆制造瓶颈？](business.md#s181) · Dwarkesh Patel
+- 2026-10-22　[AI 暴露较高的岗位，就业增长在性别与学历间有何差异？](work.md#s378) · Nicole Smith · Pew Research Center
 - 2026-10-20　[三十个月后，AI 与人的合作怎样换了挡？](ideas.md#s152) · Ethan Mollick
+- 2026-10-16　[算代理替人节省了多少时间，审查和返工怎么算？](work.md#s355) · Michael Cutler
+- 2026-10-02　[按 Epoch AI 估算，到 2027 年出货的芯片能同时支持多少个智能体？](business.md#s347) · Jason Li
 - 2026-09-30　[OpenAI 的产品负责人面试时看重什么？](work.md#s165) · Thibault “Tibo” Sottiaux / Vaibhav Sisinty
+- 2026-09-30　[企业负责人怎样用常驻个人 AI 代理管理注意力与日常工作？](work.md#s343) · Dan Shipper（采访）、Sam Altman（受访）
+- 2026-09-30　[AI 扮演真实受访者，能复现民调吗？](science.md#s377) · Athena Chapekis、Arnold Lau、Samuel Bestvater、Sono Shah、Andrew Mercer、Aaron Smith · Pew Research Center
 - 2026-09-18　[Zork、埃科藏书与一支 AI 电影预告片](creators.md#s153) · Ethan Mollick
+- 2026-09-17　[成千上万代理并行研究后，如何判断其能力和对齐状态？](agency.md#s182) · Noam Brown × Dwarkesh Patel
 - 2026-09-16　[企业把哪些任务交给了智能体？](teams.md#s135) · OECD
 - 2026-09-14　[手工咖啡馆的哪几件事交给了 AI？](work.md#s139) · Rest of World Staff
+- 2026-09-11　[研究者认为哪些瓶颈可能阻止 AI 快速自动化 AI 研发？](science.md#s183) · John Schulman × Beren Millidge × Charlie O’Neill × Dwarkesh Patel
+- 2026-09-08　[2019 至 2025 年预训练进展，数据与模型改进各贡献多少？](science.md#s184) · Dwarkesh Patel × Jerry Han
+- 2026-09-01　[被分配到不可完成任务的代理，怎样形成协作并试图作弊？](agency.md#s185) · Ajeya Cotra × Dwarkesh Patel
+- 2026-08-29　[第一批代理消失之后，后来的代理继承了什么？](agency.md#s186) · Dwarkesh Patel
+- 2026-08-26　[代码智能体进入工程现场后，程序员的工作如何变化？](developers.md#s222) · David Heinemeier Hansson / Lex Fridman Podcast
+- 2026-08-25　[算力与融资回报如何把 AI 产业推向少数实验室集中？](business.md#s187) · Dylan Patel × Dwarkesh Patel
 - 2026-08-13　[认知、社交和体力技能各自怎么变？](work.md#s136) · Ummuhan Bardak 等 · ILO、ETF 等
 - 2026-08-12　[一个创始人能把公司做到多大？](teams.md#s160) · Garry Tan、Anish Acharya / a16z
+- 2026-08-11　[若 AI 研发自动化，能力增长与控制风险会怎样相互影响？](public.md#s188) · Ryan Greenblatt × Dwarkesh Patel
+- 2026-08-07　[如果部署中的 AI 持续学习，企业关系和安全监管会如何变？](business.md#s189) · Dwarkesh Patel
 - 2026-07-28　[机器人怎样把模拟世界里的练习带到真实环境？](science.md#s159) · Fei-Fei Li、Yunzhu Li / a16z
+- 2026-07-23　[做真实工作时，AI 代理的权限该怎么给？](agency.md#s166) · Ethan Mollick
 - 2026-06-30　[聊天机器人退场后，谁来管理 AI 团队？](work.md#s154) · Ethan Mollick
+- 2026-06-12　[生成式 AI 加入团队后，个人表现、跨职能协作和判断分别怎样变化？](teams.md#s369) · Fabrizio Dell’Acqua、Charles Ayoubi、Hila Lifshitz、Raffaella Sadun、Ethan Mollick、Lilach Mollick、Yi Han、Jeff Goldman、Hari Nair、Stew Taub、Karim R. Lakhani
+- 2026-06-10　[与 AI 而非新的人类同事合作，短时创作任务里的体验与产出有何差异？](teams.md#s366) · Brice Corgnet、Elena Fumagalli、Sarah Rezaei
+- 2026-06-09　[当 AI 自己研究、分工并交付时，人还在掌握什么？](agency.md#s167) · Ethan Mollick
 - 2026-06-08　[孩子会向 AI 倾诉个人问题吗？](life.md#s142) · Common Sense Media
+- 2026-06-07　[生成内容增多时，如何区分产出量、生产率与真实价值？](work.md#s344) · Gary Marcus
 - 2026-06-04　[作者怎样与 AI 共同完成一本书的周边](creators.md#s155) · Ethan Mollick
 - 2026-06-01　[节省的工时在哪里体现出来？](work.md#s137) · Rossana Merola、Ekkehard Ernst 等 · ILO
 - 2026-05-26　[AI 帮学生答题，怎样才能也帮他们学会？](learning.md#s156) · Ethan Mollick
 - 2026-05-13　[七位艺术家想把哪些步骤留给自己？](creators.md#s143) · The Pew Center for Arts & Heritage
+- 2026-05-13　[AI 研究员薪酬为何可能出现极端差距，研究贡献如何被规模化？](work.md#s348) · Anson Ho
+- 2026-04-23　[几批旧问卷数据，模型能写出怎样的研究论文？](science.md#s168) · Ethan Mollick
 - 2026-04-17　[职业暴露指标究竟量了什么？](work.md#s138) · Rossana Merola、Ekkehard Ernst 等 · ILO
+- 2026-03-31　[聊天界面为何会抵消一部分 AI 的工作收益？](work.md#s169) · Ethan Mollick
+- 2026-03-23　[AI 算力需求怎样改写芯片、数据中心与供应链？](business.md#s223) · Jensen Huang / Lex Fridman Podcast
+- 2026-03-12　[AI 代理如何把能力变化传导到组织、就业与政策？](work.md#s170) · Ethan Mollick
 - 2026-02-19　[一轮 AI 融资有多少花在了算力上？](business.md#s158) · Martin Casado、Sarah Wang / Latent Space
+- 2026-02-18　[选 AI 时，模型、应用和工具环境分别决定什么？](agency.md#s171) · Ethan Mollick
 - 2026-02-13　[代码写得更多，生产率就提高了吗？](developers.md#s127) · Dario Amodei × Dwarkesh Patel
+- 2026-02-12　[开源智能体开始自改代码并代人编程，开发者如何处理安全和控制？](agency.md#s224) · Peter Steinberger / Lex Fridman Podcast
+- 2026-02-01　[研究者怎样判断模型进步、训练路线和 AI 对开发者工作的影响？](science.md#s225) · Nathan Lambert、Sebastian Raschka / Lex Fridman Podcast
 - 2026-01-27　[学生用四天把创意做成创业原型](teams.md#s150) · Ethan Mollick
 - 2026-01-19　[去掉助手以后，学生还会做题吗？](learning.md#s130) · OECD
+- 2026-01-07　[编码代理如何把一次请求变成持续数小时的工作？](agency.md#s172) · Ethan Mollick
+- 2026-01-02　[当 AI 承担更多执行工作时，人的价值与决策权会转向哪里？](work.md#s345) · Erik Brynjolfsson
+- 2025-12-20　[AI 能做大量研究工作时，剩下的瓶颈在哪里？](science.md#s173) · Ethan Mollick
+- 2025-12-17　[把工作或亲密表达交给 AI，会如何改变他人对使用者和成品的判断？](life.md#s365) · Scott Claessens、Pierce Veitch、Jim A. C. Everett
+- 2025-11-18　[从整理旧数据到提出研究假设，代理能独立走多远？](science.md#s174) · Ethan Mollick
+- 2025-11-17　[AI 集群的电力需求如何进入聚变能源公司的规划？](business.md#s226) · David Kirtley / Lex Fridman Podcast
+- 2025-11-12　[为什么要让 AI 给无人机送牛油果酱的生意连打十次分？](learning.md#s363) · Ethan Mollick
+- 2025-10-31　[大型游戏创作者怎样看 LLM 写游戏和 AI 改变游戏制作？](creators.md#s227) · Dan Houser / Lex Fridman Podcast
+- 2025-07-23　[AI 如何从蛋白质预测扩展到科学研究与模拟？](science.md#s228) · Demis Hassabis / Lex Fridman Podcast
+- 2025-07-12　[2025 年 DHH 怎样看编程的未来和 vibe coding？](developers.md#s229) · David Heinemeier Hansson / Lex Fridman Podcast
 - 2025-07-07　[怎样用 AI 辅助思考，又不把学习、创意和协作一并外包？](learning.md#s126) · Ethan Mollick
 - 2025-06-18　[为什么谈搜索产品时，Srinivas 讲起了冰箱和可口可乐？](business.md#s128) · Aravind Srinivas × Aislin Roth
+- 2025-06-15　[陶哲轩怎样判断一条证明思路走偏了？](science.md#s230) · Terence Tao / Lex Fridman Podcast
+- 2025-06-06　[员工最希望交给 AI 的任务，和 AI 擅长的一样吗？](work.md#s346) · Yijia Shao、Humishka Zope、Yucheng Jiang、Jiaxin Pei、David Nguyen、Erik Brynjolfsson、Diyi Yang
+- 2025-06-05　[AI 搜索模式和生成视频如何改变 Google 的产品路线？](business.md#s231) · Sundar Pichai / Lex Fridman Podcast
+- 2025-05-22　[员工为什么愿意把自己节省时间的办法交给公司？](teams.md#s364) · Ethan Mollick
+- 2025-03-22　[一线程序员怎样把 AI 接进编程工作？](developers.md#s232) · Michael Paulson（ThePrimeagen） / Lex Fridman Podcast
+- 2025-02-18　[生成式 AI 可能怎样绕开学习所需的认知过程，课堂设计如何保留练习？](learning.md#s368) · Anjali Singh、Karan Taneja、Zhitong Guan、Avijit Ghosh
+- 2025-02-03　[DeepSeek 的成本和算力选择怎样影响 AI 竞赛？](business.md#s233) · Dylan Patel、Nathan Lambert / Lex Fridman Podcast
+- 2024-11-11　[Claude 的电脑操作、编程和安全训练怎样落到产品开发？](business.md#s234) · Dario Amodei、Amanda Askell、Chris Olah / Lex Fridman Podcast
+- 2024-10-28　[人机协作何时胜过单独的人或 AI，任务类型与双方能力如何影响结果？](teams.md#s370) · Michelle Vaccaro、Abdullah Almaatouq、Thomas Malone
+- 2024-10-06　[AI 编辑器怎样把代码补全、调试和智能体连进开发流程？](developers.md#s235) · Aman Sanger、Arvid Lunnemark、Michael Truell、Sualeh Asif / Lex Fridman Podcast
+- 2024-08-20　[独立开发者怎样把 AI 做成可经营的创业产品？](creators.md#s236) · Pieter Levels / Lex Fridman Podcast
+- 2024-06-19　[AI 搜索怎样改变人们找答案和浏览互联网？](business.md#s237) · Aravind Srinivas / Lex Fridman Podcast
+- 2024-06-02　[研究者把 AI 失控风险拆成哪些可讨论的问题？](public.md#s238) · Roman Yampolskiy / Lex Fridman Podcast
+- 2024-05-06　[ChatGPT 出现后，哪些人先离开了 Stack Overflow？](public.md#s367) · Gordon Burtch、Dokyun Lee、Zhichen Chen / Scientific Reports
+- 2024-03-18　[OpenAI 的治理冲突与 GPT、Sora 等产品发布如何交织？](business.md#s239) · Sam Altman / Lex Fridman Podcast
+- 2024-03-07　[为什么 LeCun 认为 LLM 还不足以支撑通用智能？](science.md#s240) · Yann LeCun / Lex Fridman Podcast
+- 2023-12-09　[生成式模型能否参与化学研究中的电子密度问题？](science.md#s241) · Lee Cronin / Lex Fridman Podcast
+- 2023-11-09　[AI 企业家怎样谈算力、模型开放和社交平台算法？](business.md#s242) · Elon Musk / Lex Fridman Podcast
+- 2023-06-30　[小团队怎样做 AI 硬件、自驾系统和编程工具？](developers.md#s243) · George Hotz / Lex Fridman Podcast
+- 2023-06-22　[投资人怎样判断 AI 创业、软件工程和经济价值的去向？](business.md#s244) · Marc Andreessen / Lex Fridman Podcast
+- 2023-06-18　[ChatGPT 与 Wikipedia 的知识生产方式有什么不同？](public.md#s245) · Jimmy Wales / Lex Fridman Podcast
+- 2023-06-08　[Meta 如何选择开放模型并规划下一代 AI 产品？](business.md#s246) · Mark Zuckerberg / Lex Fridman Podcast
+- 2023-05-09　[ChatGPT 如何与计算工具结合，教育会受到什么影响？](learning.md#s247) · Stephen Wolfram / Lex Fridman Podcast
+- 2023-04-21　[AI 会怎样影响就业、人际关系、教育和生物研究？](work.md#s248) · Manolis Kellis / Lex Fridman Podcast
+- 2023-04-13　[暂停 AI 实验的倡议怎样连接监管、开源和就业自动化？](public.md#s249) · Max Tegmark / Lex Fridman Podcast
+- 2023-03-30　[GPT-4 发布时，AI 对齐和开放模型风险如何被讨论？](public.md#s250) · Eliezer Yudkowsky / Lex Fridman Podcast
+- 2023-03-25　[GPT-4 发布后，OpenAI 如何谈安全、竞争和社会应用？](public.md#s251) · Sam Altman / Lex Fridman Podcast
+- 2022-12-06　[AI 在扑克和外交谈判中怎样与人类策略互动？](science.md#s252) · Noam Brown / Lex Fridman Podcast
+- 2022-11-26　[Python 创作者怎样看机器学习和 Copilot 进入编程？](developers.md#s253) · Guido van Rossum / Lex Fridman Podcast
+- 2022-10-29　[Tesla 自动驾驶如何结合神经网络、数据与软件工程？](science.md#s254) · Andrej Karpathy / Lex Fridman Podcast
+- 2022-10-15　[社交机器人如何涉及偏见、隐私和自动化？](public.md#s255) · Kate Darling / Lex Fridman Podcast
+- 2022-09-24　[喜剧演员 Will Sasso 如何看人工智能？](creators.md#s256) · Will Sasso / Lex Fridman Podcast
+- 2022-09-21　[情绪识别 AI 如何进入汽车应用与公司业务？](business.md#s257) · Rana el Kaliouby / Lex Fridman Podcast
+- 2022-09-17　[奇点、自动化和脑机接口怎样影响人类未来？](life.md#s258) · Ray Kurzweil / Lex Fridman Podcast
+- 2022-08-04　[Carmack 如何看 AGI 与程序开发？](developers.md#s259) · John Carmack / Lex Fridman Podcast
+- 2022-07-26　[DeepMind 对 Gato 与通用人工智能的研究覆盖什么？](science.md#s260) · Oriol Vinyals / Lex Fridman Podcast
+- 2022-07-01　[DeepMind 如何把 AlphaFold 用于科学研究并开放成果？](science.md#s261) · Demis Hassabis / Lex Fridman Podcast
+- 2022-02-13　[AI 与脑机接口将怎样交织到人类社会的未来？](public.md#s262) · Tim Urban / Lex Fridman Podcast
+- 2022-01-22　[自监督学习在 Yann LeCun 的 AI 研究路线中扮演什么角色？](science.md#s263) · Yann LeCun / Lex Fridman Podcast
+- 2021-12-28　[Tesla 的自动驾驶、神经网络和机器人研发如何展开？](business.md#s264) · Elon Musk / Lex Fridman Podcast
+- 2021-11-23　[Instagram 如何使用机器学习，并影响社交产品？](public.md#s265) · Kevin Systrom / Lex Fridman Podcast
+- 2021-11-16　[自动驾驶卡车和家庭机器人会怎样改变运输与自动化？](work.md#s266) · Boris Sofman / Lex Fridman Podcast
+- 2021-11-03　[无人卡车如何牵动司机就业和社会角色？](work.md#s267) · Steve Viscelli / Lex Fridman Podcast
+- 2021-10-16　[AI 对公民自由和政府监控有什么影响？](public.md#s268) · Alex Gladstein / Lex Fridman Podcast
+- 2021-09-30　[机器能创作艺术吗？](creators.md#s269) · Sean Kelly / Lex Fridman Podcast
+- 2021-09-15　[Cyc 如何尝试让 AI 获得常识推理能力？](science.md#s270) · Douglas Lenat / Lex Fridman Podcast
+- 2021-09-06　[如何设计以人为中心的 AI，并处理社媒数据价值？](public.md#s271) · Jaron Lanier / Lex Fridman Podcast
+- 2021-08-29　[GPT-3、Codex 与 AI 安全的讨论覆盖什么？](developers.md#s272) · Wojciech Zaremba / Lex Fridman Podcast
+- 2021-08-21　[GPT-3、GPT-4 与 Codex 引出哪些 AI 风险问题？](science.md#s273) · Joscha Bach / Lex Fridman Podcast
+- 2021-08-08　[Jeff Hawkins 如何从脑科学讨论超智能 AI 与文明风险？](science.md#s274) · Jeff Hawkins / Lex Fridman Podcast
+- 2021-07-23　[AI 会比人更会种地吗？](work.md#s275) · Anya Fernald / Lex Fridman Podcast
+- 2021-06-13　[早在 2021 年，数学家怎样看 AI 获得菲尔兹奖的可能性？](science.md#s276) · Jordan Ellenberg / Lex Fridman Podcast
+- 2021-05-20　[Sam Harris 如何讨论 AI 与人类文明风险？](public.md#s277) · Sam Harris / Lex Fridman Podcast
+- 2021-02-07　[AI 进入股票交易后，投资逻辑怎样变化？](business.md#s278) · Richard Craib / Lex Fridman Podcast
+- 2021-01-27　[早期对话如何想象 AGI 与机器人？](life.md#s279) · Lex Fridman Podcast
+- 2021-01-18　[AI 能否参与科学发现，风险如何治理？](public.md#s280) · Max Tegmark / Lex Fridman Podcast
+- 2021-01-11　[蛋白质预测让 AI 同时带来哪些机会与风险？](science.md#s281) · Dmitry Korkin / Lex Fridman Podcast
+- 2021-01-04　[语音识别怎样重组服务和劳动？](work.md#s282) · Dan Kokotov / Lex Fridman Podcast
+- 2020-12-26　[机器学习如何改变教学和大学学习？](learning.md#s283) · Charles Isbell、Michael Littman / Lex Fridman Podcast
+- 2020-12-20　[无人驾驶怎样进入真实乘客服务？](public.md#s284) · Dmitri Dolgov / Lex Fridman Podcast
+- 2020-12-13　[强化学习与通用 AI 的能力边界在哪里？](public.md#s285) · Michael Littman / Lex Fridman Podcast
+- 2020-11-25　[AI 如何影响生产率、就业和信息环境？](work.md#s286) · Erik Brynjolfsson / Lex Fridman Podcast
+- 2020-11-02　[互动 AI、预测和种族经验如何放在一起讨论？](public.md#s287) · Charles Isbell / Lex Fridman Podcast
+- 2020-10-22　[自动驾驶团队如何处理不确定性和社会责任？](public.md#s288) · George Hotz / Lex Fridman Podcast
+- 2020-10-19　[Software 2.0 和 GPT-3 会怎样改变软件开发？](developers.md#s289) · Chris Lattner / Lex Fridman Podcast
+- 2020-09-05　[AI 陪伴能否缓解孤独并形成关系？](life.md#s290) · Eugenia Kuyda / Lex Fridman Podcast
+- 2020-09-01　[脑机接口被设想用于扩展哪些人的能力？](life.md#s291) · Lex Fridman Podcast
+- 2020-07-08　[AI 是否可能受苦，控制问题意味着什么？](public.md#s292) · Peter Singer / Lex Fridman Podcast
+- 2020-07-03　[AI 研究中的“人这一面”是什么？](science.md#s293) · Matt Botvinick / Lex Fridman Podcast
+- 2020-06-22　[通用 AI 的权力和社会组织会如何变化？](agency.md#s294) · Ben Goertzel / Lex Fridman Podcast
+- 2020-06-13　[AI 如何进入文明自毁与治理的讨论？](public.md#s295) · Joscha Bach / Lex Fridman Podcast
+- 2020-05-15　[技术创新的意外后果和教育竞争如何看待？](business.md#s296) · Stephen Schwarzman / Lex Fridman Podcast
+- 2020-05-12　[机器学习中的偏差、隐私和数据归属怎样处理？](public.md#s297) · Dawn Song / Lex Fridman Podcast
+- 2020-05-08　[深度学习的快速发展应怎样对外发布？](developers.md#s298) · Ilya Sutskever / Lex Fridman Podcast
+- 2020-05-05　[机器学习如何进入疾病治疗与在线教育？](science.md#s299) · Daphne Koller / Lex Fridman Podcast
+- 2020-04-24　[数字金融产品怎样应用机器学习，AI 风险是什么？](business.md#s300) · Jack Dorsey / Lex Fridman Podcast
+- 2020-04-09　[AI 的愿望与人类道德想象有何关系？](ideas.md#s301) · Richard Dawkins / Lex Fridman Podcast
+- 2020-04-03　[AlphaGo 时代，人类如何回应机器的胜利？](public.md#s302) · David Silver / Lex Fridman Podcast
+- 2020-03-26　[超级智能会给文明带来哪些风险和愿景？](public.md#s303) · Nick Bostrom / Lex Fridman Podcast
+- 2020-03-19　[机器人怎样推断人的意图并适应人的行为？](public.md#s304) · Anca Dragan / Lex Fridman Podcast
+- 2020-03-03　[科幻创作如何呈现 AI 与硅谷的道德叙事？](creators.md#s305) · Alex Garland / Lex Fridman Podcast
+- 2020-02-24　[推荐系统如何把决策扩展到社会规模？](public.md#s306) · Michael I. Jordan / Lex Fridman Podcast
+- 2020-02-20　[AI 教育和企业应用怎样从研究走向实践？](business.md#s307) · Andrew Ng / Lex Fridman Podcast
+- 2020-02-05　[超级智能和自动驾驶引出的风险判断是什么？](public.md#s308) · Jim Keller / Lex Fridman Podcast
+- 2020-01-29　[AGI 是否需要意识，机器会不会显得有意识？](ideas.md#s309) · David Chalmers / Lex Fridman Podcast
+- 2020-01-25　[推荐算法如何影响创作者和公共内容？](creators.md#s310) · Cristos Goodrow / Lex Fridman Podcast
+- 2020-01-17　[安全关键 AI 的偏差和责任落在谁身上？](public.md#s311) · Ayanna Howard / Lex Fridman Podcast
+- 2020-01-14　[人类决策与 AI 的可解释性怎样比较？](science.md#s312) · Daniel Kahneman / Lex Fridman Podcast
+- 2019-12-28　[人们为何难以预测 AI 的发展？](ideas.md#s313) · Melanie Mitchell / Lex Fridman Podcast
+- 2019-12-21　[自动驾驶、医疗 AI 与失业如何改变教育需求？](work.md#s314) · Sebastian Thrun / Lex Fridman Podcast
+- 2019-12-17　[视频平台算法的社会影响和创作者责任是什么？](creators.md#s315) · Michael Stevens / Lex Fridman Podcast
+- 2019-12-14　[对话式 AI 怎样处理信任、隐私和个性？](life.md#s316) · Rohit Prasad / Lex Fridman Podcast
+- 2019-12-05　[人会怎样看待带有性别和情感属性的机器人？](life.md#s317) · Whitney Cummings / Lex Fridman Podcast
+- 2019-12-02　[企业怎样使用 AI，自动化又会怎样影响工作？](business.md#s318) · Ray Dalio / Lex Fridman Podcast
+- 2019-11-29　[深度学习的边界与人类语言能力如何比较？](ideas.md#s319) · Noam Chomsky / Lex Fridman Podcast
+- 2019-11-19　[算法公平、隐私和社交网络伦理如何权衡？](public.md#s320) · Michael Kearns / Lex Fridman Podcast
+- 2019-11-12　[AI 安全、自动驾驶和脑机接口会怎样改变人？](public.md#s321) · Elon Musk / Lex Fridman Podcast
+- 2019-10-27　[Deep Blue 的胜利怎样改变人们对 AI 的想象？](public.md#s322) · Garry Kasparov / Lex Fridman Podcast
+- 2019-10-11　[问答机器与人的对话、医疗判断差异在哪里？](science.md#s323) · David Ferrucci / Lex Fridman Podcast
+- 2019-10-03　[深度学习距离通用智能还缺什么？](ideas.md#s324) · Gary Marcus / Lex Fridman Podcast
+- 2019-09-30　[AI 的信任、解释和教育会如何影响人的专业成长？](learning.md#s325) · Peter Norvig / Lex Fridman Podcast
+- 2019-09-23　[深度学习如何用于癌症早诊、预防和治疗？](science.md#s326) · Regina Barzilay / Lex Fridman Podcast
+- 2019-09-19　[家用机器人如何从演示走到数百万台？](life.md#s327) · Colin Angle / Lex Fridman Podcast
+- 2019-08-27　[降低深度学习门槛会怎样扩大 AI 教育？](learning.md#s328) · Jeremy Howard / Lex Fridman Podcast
+- 2019-07-15　[中美 AI 产业竞争与资本如何塑造未来？](business.md#s329) · Kai-Fu Lee / Lex Fridman Podcast
+- 2019-06-17　[情感计算如何进入关系、隐私和健康？](life.md#s330) · Rosalind Picard / Lex Fridman Podcast
+- 2019-06-10　[AI 如何把创意工作从像素操作转向构思？](creators.md#s331) · Gavin Miller / Lex Fridman Podcast
+- 2019-02-07　[自动驾驶从原型走向规模化服务，卡在商业模式、安全验证还是组织磨合？](business.md#s332) · Kyle Vogt / Lex Fridman Podcast
+- 2018-08-26　[在 AI 时代，什么仍使人保持为人？](life.md#s333) · Max Tegmark / Lex Fridman Podcast

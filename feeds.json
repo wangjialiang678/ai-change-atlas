@@ -17,5 +17,18 @@
   {"id": "kolwiki", "name": "nolimitkun/ai-kol-wiki", "url": "https://github.com/nolimitkun/ai-kol-wiki/commits.atom"},
   {"id": "modrn", "name": "jarmolkowicz/knowledge-base-modrn-mind", "url": "https://github.com/jarmolkowicz/knowledge-base-modrn-mind/commits.atom"},
   {"id": "pew", "name": "Pew Research Center", "url": "https://www.pewresearch.org/feed/"},
-  {"id": "wharton", "name": "Knowledge at Wharton", "url": "https://knowledge.wharton.upenn.edu/feed/"}
+  {"id": "wharton", "name": "Knowledge at Wharton", "url": "https://knowledge.wharton.upenn.edu/feed/"},
+  {"id": "nber", "name": "NBER · New Working Papers", "url": "https://www.nber.org/rss/new.xml"},
+  {"id": "oecd-education", "name": "OECD Education and Skills Today", "url": "https://oecdedutoday.com/feed/"},
+  {"id": "owid", "name": "Our World in Data", "url": "https://ourworldindata.org/atom.xml"},
+  {"id": "normal-tech", "name": "Arvind Narayanan & Sayash Kapoor · Normal Tech", "url": "https://www.normaltech.ai/feed"},
+  {"id": "metr", "name": "METR", "url": "https://metr.org/feed.xml"},
+  {"id": "openai", "name": "OpenAI News", "url": "https://openai.com/news/rss.xml"},
+  {"id": "bair", "name": "Berkeley Artificial Intelligence Research", "url": "https://bair.berkeley.edu/blog/feed.xml"},
+  {"id": "ilo-work", "name": "ILO · Future of Work", "url": "https://podcast.ilo.org/rss/podcast/fow-en-gb.xml"},
+  {"id": "diary-video", "name": "The Diary Of A CEO", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"},
+  {"id": "tim-video", "name": "The Tim Ferriss Show", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCznv7Vf9nBdJYvBagFdAHWw"},
+  {"id": "knowledge-project", "name": "The Knowledge Project · Shane Parrish", "url": "https://theknowledgeproject.libsyn.com/rss"},
+  {"id": "huberman", "name": "Huberman Lab", "url": "https://feeds.megaphone.fm/hubermanlab"},
+  {"id": "howes", "name": "The School of Greatness", "url": "https://feeds.simplecast.com/AAvup9Zz"}
 ]

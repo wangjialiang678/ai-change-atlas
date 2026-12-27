@@ -4,9 +4,39 @@ AI 进入课堂、公司和日常生活之后，哪些事情已经改变？从�
 
 [议题地图](atlas/README.md) · [人物与机构](sources.md) · [节目](podcasts.md) · [信息源](channels.md) · [最近收录](atlas/README.md#new) · [机器可读索引](index.jsonl)
 
-**165 份材料　11 个主题　50 期节目与演讲**
+**404 份材料　11 个主题　215 期节目与演讲**
+
+最近收录于 2026-12-27。下方按原作发表日期排列，补录的旧访谈见[最近收录](atlas/README.md#new)。
 
 ## 最近发表
+
+**[顺口提过的限制，为什么后来成了 AI 一直执行的规则？](atlas/agency.md#s389)**　Sholto Douglas、Simon Willison / Simon Willison’s Weblog · [2026-12-26](https://simonwillison.net/2026/Dec/26/sholto-douglas/)
+
+Douglas 谈团队使用 Claude 5.6 的经历。模型偶尔把随口提到的限制当成长期规则，使用者得回头找出它为自己加上的约束。
+
+**[一次看似误报的提醒，怎样用重放来检验？](atlas/science.md#s390)**　Daniel Balsam / Latent Space · [2026-12-26](https://latent.space/p/goodfire-2/)
+
+Goodfire 保留模型被标记前的历史，让模型从同一位置重新作答。原本没有作弊的运行，在标记位置重放后有 28.6% 出现尝试，对照位置为 1.1%。
+
+**[为什么客户比开发团队更早让机器人合并代码？](atlas/developers.md#s386)**　Daksh Gupta / Latent Space · [2026-12-24](https://latent.space/p/greptile/)
+
+伦敦一家医疗科技公司的开发者先用 Greptile 的接口审查代码。其他客户把审查意见接回编程代理，形成反复修改和复查的流程。Gupta 解释为什么一条人会忽略的吹毛求疵的意见，到了代理手里可能引发一轮不必要的改写。
+
+**[为什么把 Office 放进 Copilot，光换一个更聪明的模型还不够？](atlas/teams.md#s384)**　Jacob Andreou、Claire Vo / How I AI · [2026-12-23](https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why)
+
+微软的 Jacob Andreou 回顾团队如何改进 Copilot，从理解员工在做什么，谈到让没有编程经验的同事用 Copilot Code 做出可以交付的东西。
+
+**[当工人自己拥有 AI 系统，谁决定节省下来的工时怎么用？](atlas/teams.md#s385)**　Kenzo Soares Seto / Rest of World · [2026-12-23](https://restofworld.org/2026/workers-cooperatives-ai-alternatives/)
+
+阿根廷合作社 Eryx 的成员讨论过质检系统会不会取代工人，最后决定让它辅助人工检查。作者从巴西农业问答工具谈到布宜诺斯艾利斯法院的采购，追问谁能让合作社的原型长期运转。
+
+**[列出待办以后，谁给这些事腾出时间？](atlas/agency.md#s387)**　Richard MacManus、Vaibhav Srivastav / Latent Space · [2026-12-23](https://latent.space/p/openai-agentic-modes/)
+
+Srivastav 让个人助手整理待审查的代码、要回复的人和要跟进的想法，再让它在日历里找出十五分钟的空档，安排自己逐项处理。
+
+**[一家创业公司留下的工作记录，为什么有买家？](atlas/business.md#s388)**　swyx / Latent Space · [2026-12-23](https://latent.space/p/ainews-openhands-micro1/)
+
+从 micro1 收购 OpenHands 谈起，文章追踪一项工作在 Slack、邮件和客户系统里留下的连续记录，解释训练数据买方为什么关心这些记录能否串起真实任务。
 
 **[机器人普及以后，人们还想亲手做什么？](atlas/work.md#s123)**　Sergey Levine × Dwarkesh Patel · [2026-12-22](https://www.dwarkesh.com/p/sergey-levine-2)
 
@@ -19,34 +49,6 @@ Suno 的产品负责人 Jack Brody 谈产品经理和工程师怎样分工，从
 **[从 Google Glass 到 Udacity，什么时候该放弃一个想法？](atlas/learning.md#s125)**　Sebastian Thrun × Marina Mogilko · [2026-12-22](https://www.youtube.com/watch?v=9jyAYHFLEd0)
 
 Sebastian Thrun 从 Google Glass 讲到 Udacity，谈什么时候该放弃一个想法，什么时候还值得继续尝试。
-
-**[助手开始代人办事，怎样才能让人放心？](atlas/agency.md#s161)**　Logan Kilpatrick、Melvin Johnson / Google DeepMind · [2026-12-22](https://www.youtube.com/watch?v=6XL5RtYNyTc)
-
-Google DeepMind 的 Logan Kilpatrick 和 Melvin Johnson 谈模型迭代与产品上线之间的时间差，以及通用和专用智能体各自适合做什么。
-
-**[模型能力跃升前，研发团队在准备什么？](atlas/science.md#s162)**　Jared Kaplan、Dianne Penn / Anthropic · [2026-12-22](https://www.youtube.com/watch?v=pApih-JI1hE)
-
-Jared Kaplan 和 Dianne Penn 介绍 Claude 团队如何为下一轮模型能力变化做准备。对话录制于 2026 年 10 月，12 月发布。
-
-**[20VC 的投资人怎样回看 2026 年？](atlas/business.md#s163)**　Jason Lemkin、Rory O’Driscoll / 20VC · [2026-12-22](https://www.youtube.com/watch?v=utTTa5vPlrw)
-
-Harry Stebbings 邀请 Jason Lemkin 和 Rory O’Driscoll 评选年度创业者、基金和交易。三人也谈到新一代投资人。
-
-**[客户能自己写软件了，还愿意买什么？](atlas/business.md#s164)**　Nate B. Jones / AI News & Strategy Daily · [2026-12-22](https://www.youtube.com/watch?v=70YpX7Tc2Hk)
-
-Nate B. Jones 从不断积压的代码审查讲到两个人服务两百个客户的可能性，讨论企业买家还需要供应商提供哪些保证。
-
-**[研究可以在夜里做完，新人从哪里学会判断？](atlas/work.md#s122)**　Ethan Mollick · [2026-12-21](https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep)
-
-Mollick 让 AI 整理英国企业所有权数据并尝试写出论文。他想起，当年让自己积累经验的，恰恰是现在可以在睡梦中交给机器的工作。
-
-**[AI 会拿走工作，还是拓展人的目标？](atlas/work.md#s129)**　Boris Cherny、Katelyn Lesse × Lex Fridman · [2026-12-20](https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/)
-
-Boris Cherny 从工程师把重复工作自动化的传统谈起，解释为什么自动化并未让工作消失，反而不断打开更大的问题。对话也追问职业变化中的收入、意义与不安，并给出通过亲自使用新工具找回掌控感的建议。
-
-**[研究者知道助手替自己做了什么吗？](atlas/agency.md#s02)**　OpenAI · [2026-12-18](https://openai.com/index/human-oversight-of-ai-research/)
-
-让研究者回想刚用过的 Codex。就连自己认为最重要的决定，实际作答时也只有 51% 选对，三选一随机猜是 33%。
 
 ## 按主题浏览
 
